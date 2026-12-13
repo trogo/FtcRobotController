@@ -54,8 +54,9 @@ public class Robot {
         backLeft   = getHardware(hardwareMap, DcMotorEx.class, "backleft", "backleft");
         backRight  = getHardware(hardwareMap, DcMotorEx.class, "backright", "backright");
 
-        if (frontLeft != null) frontLeft.setDirection(DcMotorSimple.Direction.FORWARD);
-        if (backLeft != null) backLeft.setDirection(DcMotorSimple.Direction.FORWARD);
+        // Mecanum drive direction configuration: Left side motors reversed for miter gears
+        if (frontLeft != null) frontLeft.setDirection(DcMotorSimple.Direction.REVERSE);
+        if (backLeft != null) backLeft.setDirection(DcMotorSimple.Direction.REVERSE);
         if (frontRight != null) frontRight.setDirection(DcMotorSimple.Direction.FORWARD);
         if (backRight != null) backRight.setDirection(DcMotorSimple.Direction.FORWARD);
 
@@ -115,7 +116,7 @@ public class Robot {
     public void setIntakePower(double power) {
         if (intake != null) intake.setPower(power);
         if (leftIntakeServo != null) leftIntakeServo.setPower(power);
-        if (rightIntakeServo != null) rightIntakeServo.setPower(power);
+        if (rightIntakeServo != null) leftIntakeServo.setPower(power);
     }
 
     public void stopIntake() {

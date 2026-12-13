@@ -25,13 +25,13 @@ public class MecanumAutoStrafeSafe extends LinearOpMode {
 
         if (opModeIsActive()) {
             // Strategic Autonomous Sequence Execution
-            driveInches(24.0, 0.5, 0.5);    // Step 1: Drive Forward 24 inches
+            driveInches(24.0, 0.5, 5.0);    // Step 1: Drive Forward 24 inches
             sleep(250);
-            strafeInches(18.0, 0.5, 0.5);   // Step 2: Strafe Right 18 inches
+            strafeInches(18.0, 0.5, 5.0);   // Step 2: Strafe Right 18 inches
             sleep(250);
-            turnDegrees(90.0, 0.4, 0.5);    // Step 3: Turn 90 Degrees Counter-Clockwise
+            turnDegrees(90.0, 0.4, 5.0);    // Step 3: Turn 90 Degrees Counter-Clockwise
             sleep(250);
-            driveInches(-12.0, 0.5, 0.5);   // Step 4: Reverse 12 inches
+            driveInches(-12.0, 0.5, 5.0);   // Step 4: Reverse 12 inches
         }
 
         stopMotors();
