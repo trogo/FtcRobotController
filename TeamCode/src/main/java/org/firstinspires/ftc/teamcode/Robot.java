@@ -49,13 +49,13 @@ public class Robot {
 
     public void init(HardwareMap hardwareMap) {
         // --- Drivetrain Initialization ---
-        frontLeft  = getHardware(hardwareMap, DcMotorEx.class, "leftfront", "left_front_drive");
-        frontRight = getHardware(hardwareMap, DcMotorEx.class, "rightfront", "right_front_drive");
-        backLeft   = getHardware(hardwareMap, DcMotorEx.class, "leftback", "left_back_drive");
-        backRight  = getHardware(hardwareMap, DcMotorEx.class, "rightback", "right_back_drive");
+        frontLeft  = getHardware(hardwareMap, DcMotorEx.class, "frontleft", "frontleft");
+        frontRight = getHardware(hardwareMap, DcMotorEx.class, "frontright", "frontright");
+        backLeft   = getHardware(hardwareMap, DcMotorEx.class, "backleft", "backleft");
+        backRight  = getHardware(hardwareMap, DcMotorEx.class, "backright", "backright");
 
-        if (frontLeft != null) frontLeft.setDirection(DcMotorSimple.Direction.REVERSE);
-        if (backLeft != null) backLeft.setDirection(DcMotorSimple.Direction.REVERSE);
+        if (frontLeft != null) frontLeft.setDirection(DcMotorSimple.Direction.FORWARD);
+        if (backLeft != null) backLeft.setDirection(DcMotorSimple.Direction.FORWARD);
         if (frontRight != null) frontRight.setDirection(DcMotorSimple.Direction.FORWARD);
         if (backRight != null) backRight.setDirection(DcMotorSimple.Direction.FORWARD);
 

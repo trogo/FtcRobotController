@@ -3,8 +3,8 @@ package org.firstinspires.ftc.teamcode;
 import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 
-@TeleOp(name = "Mecanum Drive", group = "TeleOp")
-public class MecanumTeleOp extends LinearOpMode {
+@TeleOp(name = "Mecanum Drive (adb)", group = "TeleOp")
+public class MecanumTeleOpAvrit extends LinearOpMode {
 
     @Override
     public void runOpMode() {

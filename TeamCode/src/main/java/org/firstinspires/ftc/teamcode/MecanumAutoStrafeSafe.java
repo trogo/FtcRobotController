@@ -5,7 +5,7 @@ import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.util.ElapsedTime;
 
-@Autonomous(name = "Auto: Mecanum Movement Easy", group = "Autonomous")
+@Autonomous(name = "Avrit: Mecanum Movement Easy (adb)", group = "Autonomous")
 public class MecanumAutoStrafeSafe extends LinearOpMode {
 
     private Robot robot;
@@ -25,13 +25,13 @@ public class MecanumAutoStrafeSafe extends LinearOpMode {
 
         if (opModeIsActive()) {
             // Strategic Autonomous Sequence Execution
-            driveInches(24.0, 0.5, 3.0);    // Step 1: Drive Forward 24 inches
+            driveInches(24.0, 0.5, 0.5);    // Step 1: Drive Forward 24 inches
             sleep(250);
-            strafeInches(18.0, 0.5, 3.0);   // Step 2: Strafe Right 18 inches
+            strafeInches(18.0, 0.5, 0.5);   // Step 2: Strafe Right 18 inches
             sleep(250);
-            turnDegrees(90.0, 0.4, 3.0);    // Step 3: Turn 90 Degrees Counter-Clockwise
+            turnDegrees(90.0, 0.4, 0.5);    // Step 3: Turn 90 Degrees Counter-Clockwise
             sleep(250);
-            driveInches(-12.0, 0.5, 2.0);   // Step 4: Reverse 12 inches
+            driveInches(-12.0, 0.5, 0.5);   // Step 4: Reverse 12 inches
         }
 
         stopMotors();

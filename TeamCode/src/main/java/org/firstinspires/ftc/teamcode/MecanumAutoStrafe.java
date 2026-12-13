@@ -5,7 +5,7 @@ import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.util.ElapsedTime;
 
-@Autonomous(name = "Mecanum Auto Movement", group = "Auto")
+@Autonomous(name = "Mecanum Auto Movement (adb)", group = "Auto")
 public class MecanumAutoStrafe extends LinearOpMode {
 
     private Robot robot;
